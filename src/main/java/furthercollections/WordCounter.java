@@ -8,7 +8,7 @@ import java.util.Map;
 /**
  * Unique Word counter using a HashMap.
  *
- * Task 2 (Issue #2):
+ * Task 2 (Issue #3):
  * Complete addWord(), addSentence(), and outputResults().
  *
  * @author mdixon (adapted for SSD 2026 by Sudan Pudasaini)
@@ -32,7 +32,7 @@ public class WordCounter {
             return;
         }
 
-        // If word exists, increase its count
+        // If word already exists, increase its count
         if (wordMap.containsKey(word)) {
             wordMap.put(word, wordMap.get(word) + 1);
         } else {
